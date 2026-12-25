@@ -91,8 +91,6 @@ products — from the database and API layer up to a polished, interactive UI.
       <img src="https://img.shields.io/badge/View%20Project-39D6C8?style=flat-square&logo=github&logoColor=black" />
     </a>
   </td>
-  </tr>
-  <tr>
   <td width="50%" valign="top">
     <h3>⚡ VoltShare – EV Charging & Sharing Platform</h3>
     <p>A community-based EV charging platform that connects EV
