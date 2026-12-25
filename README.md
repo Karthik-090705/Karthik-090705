@@ -93,6 +93,18 @@ products — from the database and API layer up to a polished, interactive UI.
     </td>
   </tr>
   <tr>
+  <td width="50%" valign="top">
+    <h3>⚡ VoltShare – EV Charging & Sharing Platform</h3>
+    <p>A community-based EV charging platform that connects EV
+    owners with nearby charging providers. Features a dual-role
+    mobile app for borrowers and givers, along with an admin
+    dashboard for platform management and analytics.</p>
+    <a href="https://github.com/Karthik-090705/VoltShareEV">
+      <img src="https://img.shields.io/badge/View%20Project-39D6C8?style=flat-square&logo=github&logoColor=black" />
+    </a>
+  </td>
+</tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>📚 CourseWhiz</h3>
       <p>An AI-powered study platform that answers questions from
