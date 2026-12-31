@@ -1,5 +1,5 @@
 <!--
-  ============================================================
+============================================================
   SETUP CHECKLIST (delete this comment block once you're done)
   ============================================================
   1. This file must live in a repo named EXACTLY like your username:
